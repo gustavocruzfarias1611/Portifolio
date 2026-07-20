@@ -28,3 +28,11 @@
 - Tecnologias agrupadas por finalidade.
 - Materiais profissionais reais para download.
 - Responsividade completa e acessibilidade básica.
+
+
+## Seção de recomendações profissionais
+- Cinco depoimentos publicados no LinkedIn.
+- Fotos locais em `assets/depoimentos/`.
+- Destaque para suporte, processos, sistemas, colaboração e desenvolvimento tecnológico.
+- Depoimentos completos expansíveis sem dependência de JavaScript.
+- Link direto para a área de recomendações do perfil no LinkedIn.
